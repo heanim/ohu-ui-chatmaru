@@ -44,8 +44,8 @@ body {
 
 #loading .loading-image {
   display: block;
-  width: clamp(200px, 28vw, 280px);
-  max-width: 75vw;
+  width: clamp(100px, 14vw, 140px);
+  max-width: 37.5vw;
   height: auto;
 }
 
