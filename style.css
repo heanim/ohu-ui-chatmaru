@@ -42,6 +42,13 @@ body {
   transition: opacity 0.45s ease;
 }
 
+#loading .loading-image {
+  display: block;
+  width: clamp(200px, 28vw, 280px);
+  max-width: 75vw;
+  height: auto;
+}
+
 #loading.is-hidden {
   opacity: 0;
   pointer-events: none;
